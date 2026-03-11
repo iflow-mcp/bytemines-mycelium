@@ -1,6 +1,6 @@
 import { z } from "zod";
 import type { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
-import { ALL_TOOL_IDS, type McpServerConfig } from "@mycelish/core";
+import { ALL_TOOL_IDS, type McpServerConfig } from "@iflow-mcp/bytemines-mycelium-core";
 
 export function registerConfigTools(server: McpServer): void {
   server.registerTool("mycelium_status", {

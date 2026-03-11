@@ -5,7 +5,7 @@
 
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
-import type { McpServerConfig } from "@mycelish/core";
+import type { McpServerConfig } from "@iflow-mcp/bytemines-mycelium-core";
 import type { TraceLogger } from "./tracer.js";
 
 const execFileAsync = promisify(execFile);

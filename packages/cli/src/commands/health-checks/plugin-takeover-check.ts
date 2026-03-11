@@ -14,7 +14,7 @@
 import * as fs from "node:fs/promises";
 import * as path from "node:path";
 import * as os from "node:os";
-import { expandPath } from "@mycelish/core";
+import { expandPath } from "@iflow-mcp/bytemines-mycelium-core";
 import { loadStateManifest, ITEM_SECTIONS, type ItemConfig } from "../../core/manifest-state.js";
 import { readFileIfExists } from "../../core/fs-helpers.js";
 import { scanPluginComponents } from "../../core/plugin-scanner.js";

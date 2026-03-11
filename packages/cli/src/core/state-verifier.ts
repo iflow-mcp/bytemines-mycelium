@@ -14,7 +14,7 @@ import {
   ALL_TOOL_IDS,
   TOOL_REGISTRY,
   resolvePath,
-} from "@mycelish/core";
+} from "@iflow-mcp/bytemines-mycelium-core";
 import { readFileIfExists } from "./fs-helpers.js";
 import { getItemState, type ItemStateInfo, type ItemType } from "./manifest-state.js";
 
@@ -85,9 +85,9 @@ async function checkMcpInTool(name: string, toolId: ToolId): Promise<{ present: 
 }
 
 /** Check if a skill/agent/command directory/symlink exists in a tool's dir */
-async function checkFileInToolDir(name: string, toolId: ToolId, pathKey: keyof import("@mycelish/core").ToolPaths): Promise<{ present: boolean; configPath: string | null; details?: string }> {
+async function checkFileInToolDir(name: string, toolId: ToolId, pathKey: keyof import("@iflow-mcp/bytemines-mycelium-core").ToolPaths): Promise<{ present: boolean; configPath: string | null; details?: string }> {
   const desc = TOOL_REGISTRY[toolId];
-  const dirPath = resolvePath(desc.paths[pathKey] as import("@mycelish/core").PathSpec);
+  const dirPath = resolvePath(desc.paths[pathKey] as import("@iflow-mcp/bytemines-mycelium-core").PathSpec);
   if (!dirPath) return { present: false, configPath: null, details: `no ${pathKey} path configured` };
 
   try {

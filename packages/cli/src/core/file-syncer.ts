@@ -7,7 +7,7 @@
 
 import * as fs from "node:fs/promises";
 import * as path from "node:path";
-import type { ItemState } from "@mycelish/core";
+import type { ItemState } from "@iflow-mcp/bytemines-mycelium-core";
 
 // ============================================================================
 // Types

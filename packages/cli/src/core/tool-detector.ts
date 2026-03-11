@@ -3,7 +3,7 @@
  */
 import { execFileSync } from "child_process";
 import { existsSync } from "node:fs";
-import { TOOL_REGISTRY, resolvePath } from "@mycelish/core";
+import { TOOL_REGISTRY, resolvePath } from "@iflow-mcp/bytemines-mycelium-core";
 
 export interface ToolInfo {
   id: string;

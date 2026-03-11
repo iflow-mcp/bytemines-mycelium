@@ -5,7 +5,7 @@
 import { execFile } from "node:child_process";
 import * as fs from "node:fs/promises";
 import { promisify } from "node:util";
-import { TOOL_REGISTRY, resolvePath, pathExists } from "@mycelish/core";
+import { TOOL_REGISTRY, resolvePath, pathExists } from "@iflow-mcp/bytemines-mycelium-core";
 import type { DiagnosticResult } from "./types.js";
 
 /**

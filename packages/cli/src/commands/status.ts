@@ -21,7 +21,7 @@ import {
   expandPath,
   pathExists,
   formatStatus,
-} from "@mycelish/core";
+} from "@iflow-mcp/bytemines-mycelium-core";
 import { loadStateManifest } from "../core/manifest-state.js";
 
 // ============================================================================

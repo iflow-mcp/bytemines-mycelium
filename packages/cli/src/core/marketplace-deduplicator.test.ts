@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { deduplicateEntries } from "./marketplace-deduplicator.js";
-import type { MarketplaceSearchResult } from "@mycelish/core";
+import type { MarketplaceSearchResult } from "@iflow-mcp/bytemines-mycelium-core";
 
 function entry(name: string, source: string, overrides: Record<string, unknown> = {}) {
   return { name, description: "", source, type: "skill" as const, ...overrides };

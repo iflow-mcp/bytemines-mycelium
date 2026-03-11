@@ -11,7 +11,7 @@ import {
   resolvePath,
   expandPath,
   pathExists,
-} from "@mycelish/core";
+} from "@iflow-mcp/bytemines-mycelium-core";
 import type { DiagnosticResult } from "./types.js";
 
 /**

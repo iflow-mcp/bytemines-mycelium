@@ -7,7 +7,7 @@ import {
   TOOL_REGISTRY,
   resolvePath,
   pathExists,
-} from "@mycelish/core";
+} from "@iflow-mcp/bytemines-mycelium-core";
 import {
   checkGlobalMyceliumExists,
   checkManifestValid,

@@ -5,8 +5,8 @@
 
 import * as fs from "node:fs/promises";
 import * as path from "node:path";
-import type { McpServerConfig } from "@mycelish/core";
-import { TOOL_REGISTRY, expandPath } from "@mycelish/core";
+import type { McpServerConfig } from "@iflow-mcp/bytemines-mycelium-core";
+import { TOOL_REGISTRY, expandPath } from "@iflow-mcp/bytemines-mycelium-core";
 import { readFileIfExists, mkdirp } from "./fs-helpers.js";
 import { GenericAdapter } from "./auto-adapter.js";
 
@@ -122,7 +122,7 @@ export function getAdapter(toolId: string): import("./adapter-base.js").ToolAdap
   return createAdapter(desc);
 }
 
-export function createAdapter(desc: import("@mycelish/core").ToolDescriptor): import("./adapter-base.js").ToolAdapter {
+export function createAdapter(desc: import("@iflow-mcp/bytemines-mycelium-core").ToolDescriptor): import("./adapter-base.js").ToolAdapter {
   if (desc.mcp.entryShape === "openclaw") return new OpenClawAdapter();
   return new GenericAdapter(desc);
 }

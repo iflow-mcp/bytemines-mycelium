@@ -20,8 +20,8 @@ import { getLivePluginState } from "../core/plugin-state.js";
 import { asyncHandler } from "./async-handler.js";
 
 import type { ItemConfig } from "../core/manifest-state.js";
-import type { ToolId, Capability } from "@mycelish/core";
-import { TOOL_REGISTRY } from "@mycelish/core";
+import type { ToolId, Capability } from "@iflow-mcp/bytemines-mycelium-core";
+import { TOOL_REGISTRY } from "@iflow-mcp/bytemines-mycelium-core";
 import type { Express } from "express";
 
 /** Get installed tools that have a specific capability. */
@@ -231,7 +231,7 @@ export function registerStateRoutes(app: Express): void {
     const type = (req.query.type as string) || undefined;
     const result = await verifyItemState(name, {
       projectRoot: process.cwd(),
-      tool: tool as import("@mycelish/core").ToolId | undefined,
+      tool: tool as import("@iflow-mcp/bytemines-mycelium-core").ToolId | undefined,
       type: type as import("../core/manifest-state.js").ItemType | undefined,
     });
     res.json(result);

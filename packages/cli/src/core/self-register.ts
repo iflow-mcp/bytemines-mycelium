@@ -3,8 +3,8 @@
  * Called during `mycelium init`.
  */
 import { execFileSync } from "node:child_process";
-import type { McpServerConfig } from "@mycelish/core";
-import { ALL_TOOL_IDS } from "@mycelish/core";
+import type { McpServerConfig } from "@iflow-mcp/bytemines-mycelium-core";
+import { ALL_TOOL_IDS } from "@iflow-mcp/bytemines-mycelium-core";
 import { syncToTool } from "./sync-writer.js";
 import type { TraceLogger } from "./tracer.js";
 

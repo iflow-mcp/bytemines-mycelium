@@ -6,7 +6,7 @@ import { asyncHandler } from "./async-handler.js";
 import { getLivePluginState } from "../core/plugin-state.js";
 
 import type { Express } from "express";
-import type { ToolId } from "@mycelish/core";
+import type { ToolId } from "@iflow-mcp/bytemines-mycelium-core";
 
 export function registerPluginsRoutes(app: Express): void {
   const router = Router();

@@ -19,7 +19,7 @@ import type {
   Skill,
   FileItem,
   SkillManifest,
-} from "@mycelish/core";
+} from "@iflow-mcp/bytemines-mycelium-core";
 import * as fs from "node:fs/promises";
 import { MYCELIUM_HOME, readFileIfExists } from "./fs-helpers.js";
 import { loadItemsFromDir } from "./item-loader.js";

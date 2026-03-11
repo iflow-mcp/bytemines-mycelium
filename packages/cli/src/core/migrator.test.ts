@@ -11,7 +11,7 @@ import type {
   ScannedSkill,
   ScannedMcp,
   MigrationPlan,
-} from "@mycelish/core";
+} from "@iflow-mcp/bytemines-mycelium-core";
 
 // ============================================================================
 // Helpers

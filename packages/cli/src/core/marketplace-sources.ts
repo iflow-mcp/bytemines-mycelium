@@ -3,8 +3,8 @@
  *
  * Extracted from marketplace.ts to keep functions under 60 lines.
  */
-import type { MarketplaceEntry, MarketplaceSearchResult } from "@mycelish/core";
-import { MARKETPLACE_SOURCES as MS } from "@mycelish/core";
+import type { MarketplaceEntry, MarketplaceSearchResult } from "@iflow-mcp/bytemines-mycelium-core";
+import { MARKETPLACE_SOURCES as MS } from "@iflow-mcp/bytemines-mycelium-core";
 import * as fs from "node:fs/promises";
 import * as os from "node:os";
 import * as path from "node:path";

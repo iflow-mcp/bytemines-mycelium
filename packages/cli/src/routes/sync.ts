@@ -1,10 +1,10 @@
 import { Router } from "express";
 import { asyncHandler } from "./async-handler.js";
-import { ALL_TOOL_IDS } from "@mycelish/core";
+import { ALL_TOOL_IDS } from "@iflow-mcp/bytemines-mycelium-core";
 import { syncAll } from "../commands/sync.js";
 
 import type { Express } from "express";
-import type { ToolId } from "@mycelish/core";
+import type { ToolId } from "@iflow-mcp/bytemines-mycelium-core";
 
 export function registerSyncRoutes(app: Express): void {
   const router = Router();

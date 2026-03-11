@@ -7,8 +7,8 @@ vi.mock("node:fs/promises", () => ({
   readdir: vi.fn(),
 }));
 
-vi.mock("@mycelish/core", async (importOriginal) => {
-  const actual = await importOriginal<typeof import("@mycelish/core")>();
+vi.mock("@iflow-mcp/bytemines-mycelium-core", async (importOriginal) => {
+  const actual = await importOriginal<typeof import("@iflow-mcp/bytemines-mycelium-core")>();
   return {
     ...actual,
     expandPath: (p: string) => p.replace("~", "/mock/home"),

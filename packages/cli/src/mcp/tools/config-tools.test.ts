@@ -162,7 +162,7 @@ describe("mycelium_sync handler", () => {
     const { McpServer } = await import("@modelcontextprotocol/sdk/server/mcp.js");
     const { registerConfigTools } = await import("./config-tools.js");
     const { syncToTool } = await import("../../core/sync-writer.js");
-    const { ALL_TOOL_IDS } = await import("@mycelish/core");
+    const { ALL_TOOL_IDS } = await import("@iflow-mcp/bytemines-mycelium-core");
 
     const server = new McpServer({ name: "test", version: "0.0.1" });
     const handlers: Record<string, Function> = {};

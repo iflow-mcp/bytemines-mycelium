@@ -1,4 +1,4 @@
-import type { MigrationManifest } from "@mycelish/core";
+import type { MigrationManifest } from "@iflow-mcp/bytemines-mycelium-core";
 
 export interface PluginComponents {
   marketplace: string;

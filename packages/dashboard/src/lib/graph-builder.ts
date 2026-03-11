@@ -1,5 +1,5 @@
 import type { Status } from "@/types";
-import { TOOL_REGISTRY } from "@mycelish/core";
+import { TOOL_REGISTRY } from "@iflow-mcp/bytemines-mycelium-core";
 
 export interface ScanData {
   toolId: string;

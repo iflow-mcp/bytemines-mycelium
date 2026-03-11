@@ -10,7 +10,7 @@ import type {
   MigrationResult,
   MigrationManifest,
   MigrationManifestEntry,
-} from "@mycelish/core";
+} from "@iflow-mcp/bytemines-mycelium-core";
 
 import { mkdirp, MYCELIUM_HOME } from "../fs-helpers.js";
 import { serializeMcpsYaml } from "./manifest.js";

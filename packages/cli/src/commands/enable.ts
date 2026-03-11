@@ -8,7 +8,7 @@
  */
 
 import { Command } from "commander";
-import { type ToolId, ALL_TOOL_IDS } from "@mycelish/core";
+import { type ToolId, ALL_TOOL_IDS } from "@iflow-mcp/bytemines-mycelium-core";
 import { getTracer } from "../core/global-tracer.js";
 import {
   loadStateManifest,

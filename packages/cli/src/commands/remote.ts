@@ -4,7 +4,7 @@
 import * as path from "node:path";
 import { Command } from "commander";
 import { execFileSync } from "node:child_process";
-import { expandPath } from "@mycelish/core";
+import { expandPath } from "@iflow-mcp/bytemines-mycelium-core";
 import { ensureGitignore, generateEnvTemplate, getMissingEnvVars, setupEnvVars } from "../core/env-template.js";
 import { detectMcpOverrides, loadMachineOverrides, saveMachineOverrides, rescanOverrides } from "../core/machine-overrides.js";
 import { readFileIfExists, mkdirp } from "../core/fs-helpers.js";

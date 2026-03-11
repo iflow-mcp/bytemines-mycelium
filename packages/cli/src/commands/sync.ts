@@ -20,7 +20,7 @@ import {
   TOOL_REGISTRY,
   resolvePath,
   expandPath,
-} from "@mycelish/core";
+} from "@iflow-mcp/bytemines-mycelium-core";
 import {
   loadAndMergeAllConfigs,
   loadGlobalConfig,

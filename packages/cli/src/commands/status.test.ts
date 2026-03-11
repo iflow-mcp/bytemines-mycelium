@@ -12,8 +12,8 @@ import * as fs from "node:fs/promises";
 import * as path from "node:path";
 
 // Mock resolvePath so tests don't scan real system directories (e.g. ~/.claude/agents/)
-vi.mock("@mycelish/core", async (importOriginal) => {
-  const actual = await importOriginal<typeof import("@mycelish/core")>();
+vi.mock("@iflow-mcp/bytemines-mycelium-core", async (importOriginal) => {
+  const actual = await importOriginal<typeof import("@iflow-mcp/bytemines-mycelium-core")>();
   return { ...actual, resolvePath: () => null };
 });
 
@@ -218,7 +218,7 @@ describe("status command", () => {
       const statuses = await getAllStatusFromPath(mockMyceliumDir);
 
       // Should have status for all supported tools
-      expect(statuses.length).toBe((await import("@mycelish/core")).ALL_TOOL_IDS.length);
+      expect(statuses.length).toBe((await import("@iflow-mcp/bytemines-mycelium-core")).ALL_TOOL_IDS.length);
 
       // Verify all tool IDs are present
       const toolIds = statuses.map((s) => s.tool);

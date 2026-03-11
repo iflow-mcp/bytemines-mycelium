@@ -7,7 +7,7 @@
 
 import * as fs from "node:fs";
 import * as path from "node:path";
-import { expandPath } from "@mycelish/core";
+import { expandPath } from "@iflow-mcp/bytemines-mycelium-core";
 
 const CONFIG_FILE_PATTERNS = [
   "manifest.yaml",

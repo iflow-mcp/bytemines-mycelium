@@ -29,8 +29,8 @@ vi.mock("node:fs/promises", () => ({
   readlink: vi.fn(),
 }));
 
-// Mock @mycelish/core
-vi.mock("@mycelish/core", () => ({
+// Mock @iflow-mcp/bytemines-mycelium-core
+vi.mock("@iflow-mcp/bytemines-mycelium-core", () => ({
   expandPath: (p: string) => {
     if (p.startsWith("~")) {
       return path.join("/mock/home", p.slice(1));
@@ -214,7 +214,7 @@ describe("doctor command", () => {
 
   describe("checkGlobalMyceliumExists", () => {
     it("returns pass when ~/.mycelium exists", async () => {
-      const { pathExists } = await import("@mycelish/core");
+      const { pathExists } = await import("@iflow-mcp/bytemines-mycelium-core");
       vi.mocked(pathExists).mockResolvedValue(true);
 
       const { checkGlobalMyceliumExists } = await import("./doctor.js");
@@ -226,7 +226,7 @@ describe("doctor command", () => {
     });
 
     it("returns fail when ~/.mycelium does not exist", async () => {
-      const { pathExists } = await import("@mycelish/core");
+      const { pathExists } = await import("@iflow-mcp/bytemines-mycelium-core");
       vi.mocked(pathExists).mockResolvedValue(false);
 
       const { checkGlobalMyceliumExists } = await import("./doctor.js");
@@ -240,7 +240,7 @@ describe("doctor command", () => {
 
   describe("checkManifestValid", () => {
     it("returns pass when manifest.yaml is valid", async () => {
-      const { pathExists } = await import("@mycelish/core");
+      const { pathExists } = await import("@iflow-mcp/bytemines-mycelium-core");
       const fs = await import("node:fs/promises");
 
       vi.mocked(pathExists).mockResolvedValue(true);
@@ -260,7 +260,7 @@ tools:
     });
 
     it("returns fail when manifest.yaml does not exist", async () => {
-      const { pathExists } = await import("@mycelish/core");
+      const { pathExists } = await import("@iflow-mcp/bytemines-mycelium-core");
       vi.mocked(pathExists).mockResolvedValue(false);
 
       const { checkManifestValid } = await import("./doctor.js");
@@ -272,7 +272,7 @@ tools:
     });
 
     it("returns fail when manifest.yaml has invalid YAML syntax", async () => {
-      const { pathExists } = await import("@mycelish/core");
+      const { pathExists } = await import("@iflow-mcp/bytemines-mycelium-core");
       const fs = await import("node:fs/promises");
 
       vi.mocked(pathExists).mockResolvedValue(true);
@@ -293,7 +293,7 @@ tools:
 
   describe("checkToolPathExists", () => {
     it("returns pass when tool skills directory exists", async () => {
-      const { pathExists } = await import("@mycelish/core");
+      const { pathExists } = await import("@iflow-mcp/bytemines-mycelium-core");
       vi.mocked(pathExists).mockResolvedValue(true);
 
       const { checkToolPathExists } = await import("./doctor.js");
@@ -304,7 +304,7 @@ tools:
     });
 
     it("returns warn when tool skills directory does not exist", async () => {
-      const { pathExists } = await import("@mycelish/core");
+      const { pathExists } = await import("@iflow-mcp/bytemines-mycelium-core");
       vi.mocked(pathExists).mockResolvedValue(false);
 
       const { checkToolPathExists } = await import("./doctor.js");
@@ -318,7 +318,7 @@ tools:
 
   describe("checkBrokenSymlinks", () => {
     it("returns pass when no symlinks are broken", async () => {
-      const { pathExists } = await import("@mycelish/core");
+      const { pathExists } = await import("@iflow-mcp/bytemines-mycelium-core");
       const fs = await import("node:fs/promises");
 
       vi.mocked(pathExists).mockResolvedValue(true);
@@ -337,7 +337,7 @@ tools:
     });
 
     it("returns fail when symlinks are broken", async () => {
-      const { pathExists } = await import("@mycelish/core");
+      const { pathExists } = await import("@iflow-mcp/bytemines-mycelium-core");
       const fs = await import("node:fs/promises");
 
       vi.mocked(pathExists).mockResolvedValue(true);
@@ -359,7 +359,7 @@ tools:
     });
 
     it("returns pass when directory does not exist", async () => {
-      const { pathExists } = await import("@mycelish/core");
+      const { pathExists } = await import("@iflow-mcp/bytemines-mycelium-core");
       vi.mocked(pathExists).mockResolvedValue(false);
 
       const { checkBrokenSymlinks } = await import("./doctor.js");
@@ -372,7 +372,7 @@ tools:
 
   describe("checkMcpConfigJson", () => {
     it("returns pass when MCP JSON config is valid", async () => {
-      const { pathExists } = await import("@mycelish/core");
+      const { pathExists } = await import("@iflow-mcp/bytemines-mycelium-core");
       const fs = await import("node:fs/promises");
 
       vi.mocked(pathExists).mockResolvedValue(true);
@@ -392,7 +392,7 @@ tools:
     });
 
     it("returns fail when MCP JSON config has invalid syntax", async () => {
-      const { pathExists } = await import("@mycelish/core");
+      const { pathExists } = await import("@iflow-mcp/bytemines-mycelium-core");
       const fs = await import("node:fs/promises");
 
       vi.mocked(pathExists).mockResolvedValue(true);
@@ -406,7 +406,7 @@ tools:
     });
 
     it("returns pass when config file does not exist (not required)", async () => {
-      const { pathExists } = await import("@mycelish/core");
+      const { pathExists } = await import("@iflow-mcp/bytemines-mycelium-core");
       vi.mocked(pathExists).mockResolvedValue(false);
 
       const { checkMcpConfigJson } = await import("./doctor.js");
@@ -419,7 +419,7 @@ tools:
 
   describe("checkMcpConfigYaml", () => {
     it("returns pass when MCP YAML config is valid", async () => {
-      const { pathExists } = await import("@mycelish/core");
+      const { pathExists } = await import("@iflow-mcp/bytemines-mycelium-core");
       const fs = await import("node:fs/promises");
 
       vi.mocked(pathExists).mockResolvedValue(true);
@@ -442,7 +442,7 @@ mcps:
     });
 
     it("returns fail when MCP YAML config has invalid syntax", async () => {
-      const { pathExists } = await import("@mycelish/core");
+      const { pathExists } = await import("@iflow-mcp/bytemines-mycelium-core");
       const fs = await import("node:fs/promises");
 
       vi.mocked(pathExists).mockResolvedValue(true);
@@ -463,7 +463,7 @@ mcps:
     });
 
     it("returns pass when config file does not exist (not required)", async () => {
-      const { pathExists } = await import("@mycelish/core");
+      const { pathExists } = await import("@iflow-mcp/bytemines-mycelium-core");
       vi.mocked(pathExists).mockResolvedValue(false);
 
       const { checkMcpConfigYaml } = await import("./doctor.js");
@@ -478,7 +478,7 @@ mcps:
 
   describe("checkOrphanedConfigs", () => {
     it("returns pass when no orphaned configs exist", async () => {
-      const { pathExists } = await import("@mycelish/core");
+      const { pathExists } = await import("@iflow-mcp/bytemines-mycelium-core");
       const fs = await import("node:fs/promises");
 
       // Manifest has claude-code enabled
@@ -501,7 +501,7 @@ tools:
     });
 
     it("returns warn when orphaned skill symlinks exist for disabled tools", async () => {
-      const { pathExists } = await import("@mycelish/core");
+      const { pathExists } = await import("@iflow-mcp/bytemines-mycelium-core");
       const fs = await import("node:fs/promises");
 
       // Manifest has claude-code disabled
@@ -528,7 +528,7 @@ tools:
 
   describe("runAllChecks", () => {
     it("runs all diagnostic checks and returns summary", async () => {
-      const { pathExists } = await import("@mycelish/core");
+      const { pathExists } = await import("@iflow-mcp/bytemines-mycelium-core");
       const fs = await import("node:fs/promises");
 
       // Setup: everything is healthy
@@ -553,7 +553,7 @@ tools:
     });
 
     it("reports all issues found", async () => {
-      const { pathExists } = await import("@mycelish/core");
+      const { pathExists } = await import("@iflow-mcp/bytemines-mycelium-core");
 
       // Setup: mycelium not initialized
       vi.mocked(pathExists).mockResolvedValue(false);

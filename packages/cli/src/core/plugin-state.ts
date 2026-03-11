@@ -11,7 +11,7 @@ import * as fs from "node:fs/promises";
 import * as os from "node:os";
 import * as path from "node:path";
 
-import type { PluginInfo } from "@mycelish/core";
+import type { PluginInfo } from "@iflow-mcp/bytemines-mycelium-core";
 import { scanPluginCache } from "./plugin-scanner.js";
 import { getDisabledItems, loadStateManifest, ITEM_SECTIONS } from "./manifest-state.js";
 import type { ItemConfig } from "./manifest-state.js";

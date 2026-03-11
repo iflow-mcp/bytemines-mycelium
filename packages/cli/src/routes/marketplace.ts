@@ -12,7 +12,7 @@ import {
 import { clearAllCaches } from "../core/marketplace-cache.js";
 import { asyncHandler } from "./async-handler.js";
 
-import type { MarketplaceSource, MarketplaceEntry, MarketplaceConfig } from "@mycelish/core";
+import type { MarketplaceSource, MarketplaceEntry, MarketplaceConfig } from "@iflow-mcp/bytemines-mycelium-core";
 import type { Express } from "express";
 
 export function registerMarketplaceRoutes(app: Express): void {

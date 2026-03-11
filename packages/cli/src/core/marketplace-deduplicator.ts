@@ -2,8 +2,8 @@
  * Marketplace deduplication — flatten and deduplicate results from multiple sources.
  * Groups by name (case-insensitive), keeps highest-priority source, merges best metadata.
  */
-import type { MarketplaceEntry, MarketplaceSearchResult } from "@mycelish/core";
-import { MARKETPLACE_SOURCES as MS } from "@mycelish/core";
+import type { MarketplaceEntry, MarketplaceSearchResult } from "@iflow-mcp/bytemines-mycelium-core";
+import { MARKETPLACE_SOURCES as MS } from "@iflow-mcp/bytemines-mycelium-core";
 
 /** Source priority — lower index = higher priority */
 const SOURCE_PRIORITY: string[] = [

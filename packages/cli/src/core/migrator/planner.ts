@@ -9,7 +9,7 @@ import type {
   MigrationPlan,
   MigrationConflict,
   ConflictStrategy,
-} from "@mycelish/core";
+} from "@iflow-mcp/bytemines-mycelium-core";
 
 export function generateMigrationPlan(
   scans: ToolScanResult[],

@@ -12,8 +12,8 @@ vi.mock("node:fs/promises", () => ({
   lstat: vi.fn().mockRejectedValue(new Error("ENOENT")),
 }));
 
-vi.mock("@mycelish/core", async (importOriginal) => {
-  const actual = await importOriginal<typeof import("@mycelish/core")>();
+vi.mock("@iflow-mcp/bytemines-mycelium-core", async (importOriginal) => {
+  const actual = await importOriginal<typeof import("@iflow-mcp/bytemines-mycelium-core")>();
   return {
     ...actual,
     expandPath: vi.fn((p: string) => p.replace("~", "/mock/home")),

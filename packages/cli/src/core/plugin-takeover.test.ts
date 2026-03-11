@@ -22,8 +22,8 @@ vi.mock("./global-tracer.js", () => ({
 }));
 
 // Mock expandPath to identity
-vi.mock("@mycelish/core", async (importOriginal) => {
-  const orig = await importOriginal<typeof import("@mycelish/core")>();
+vi.mock("@iflow-mcp/bytemines-mycelium-core", async (importOriginal) => {
+  const orig = await importOriginal<typeof import("@iflow-mcp/bytemines-mycelium-core")>();
   return { ...orig, expandPath: (p: string) => p };
 });
 

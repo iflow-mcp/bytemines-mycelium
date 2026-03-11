@@ -6,7 +6,7 @@ import {
   updateMarketplaceEntry, purgeItem, refreshMarketplaceCache, fetchAvailableUpdates,
   fetchMyceliumVersion,
 } from "@/lib/api";
-import type { MarketplaceConfig } from "@mycelish/core";
+import type { MarketplaceConfig } from "@iflow-mcp/bytemines-mycelium-core";
 import { SkillCard } from "./SkillCard";
 import type { MarketplaceItem } from "./SkillCard";
 import { SkillDetailPanel } from "./SkillDetailPanel";

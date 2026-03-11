@@ -5,7 +5,7 @@ import { describe, it, expect, vi, beforeEach } from "vitest";
 import * as fs from "node:fs/promises";
 import * as path from "node:path";
 import * as os from "node:os";
-import type { McpServerConfig } from "@mycelish/core";
+import type { McpServerConfig } from "@iflow-mcp/bytemines-mycelium-core";
 
 vi.mock("node:fs/promises");
 

@@ -12,7 +12,7 @@
  */
 
 import { Command } from "commander";
-import type { ToolId, ConflictStrategy } from "@mycelish/core";
+import type { ToolId, ConflictStrategy } from "@iflow-mcp/bytemines-mycelium-core";
 import {
   scanAllTools,
   scanTool,

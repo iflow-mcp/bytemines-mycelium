@@ -2,7 +2,7 @@ import { Command } from "commander";
 import os from "node:os";
 import fs from "node:fs";
 import path from "node:path";
-import type { LogEntry } from "@mycelish/core";
+import type { LogEntry } from "@iflow-mcp/bytemines-mycelium-core";
 import { getTracer } from "../core/global-tracer.js";
 import type { TraceQueryOptions } from "../core/trace-store.js";
 

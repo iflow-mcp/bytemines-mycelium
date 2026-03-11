@@ -6,8 +6,8 @@ import type {
   MarketplaceEntryType,
   MarketplaceSearchResult,
   MarketplaceSource,
-} from "@mycelish/core";
-import { MARKETPLACE_SOURCES as MS } from "@mycelish/core";
+} from "@iflow-mcp/bytemines-mycelium-core";
+import { MARKETPLACE_SOURCES as MS } from "@iflow-mcp/bytemines-mycelium-core";
 import { deduplicateEntries } from "./marketplace-deduplicator.js";
 import {
   getRegistryEntry,
@@ -357,7 +357,7 @@ async function installPlugin(
 // ============================================================================
 
 async function autoSync(): Promise<void> {
-  const { ALL_TOOL_IDS } = await import("@mycelish/core");
+  const { ALL_TOOL_IDS } = await import("@iflow-mcp/bytemines-mycelium-core");
   const { syncAll } = await import("../commands/sync.js");
   const enabledTools: Record<string, { enabled: boolean }> = Object.fromEntries(
     ALL_TOOL_IDS.map((id: string) => [id, { enabled: true }])

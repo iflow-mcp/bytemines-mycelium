@@ -26,7 +26,7 @@ export function registerResources(server: McpServer): void {
     "mycelium://tools",
     { description: "Tool registry — all 9 supported tools with capabilities, paths, and formats" },
     async () => {
-      const { TOOL_REGISTRY } = await import("@mycelish/core");
+      const { TOOL_REGISTRY } = await import("@iflow-mcp/bytemines-mycelium-core");
       return {
         contents: [{
           uri: "mycelium://tools",

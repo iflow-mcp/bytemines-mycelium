@@ -13,7 +13,7 @@ import vscodeSvg from "./svg/vscode.svg?raw";
 import antigravitySvg from "./svg/antigravity.svg?raw";
 import githubSvg from "./svg/github.svg?raw";
 import mcpSvg from "./svg/mcp.svg?raw";
-import { TOOL_REGISTRY } from "@mycelish/core";
+import { TOOL_REGISTRY } from "@iflow-mcp/bytemines-mycelium-core";
 
 interface IconProps {
   size?: number;

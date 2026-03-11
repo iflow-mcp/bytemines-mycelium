@@ -3,7 +3,7 @@
  */
 import * as fs from "node:fs/promises";
 import * as path from "node:path";
-import { expandPath } from "@mycelish/core";
+import { expandPath } from "@iflow-mcp/bytemines-mycelium-core";
 import { readFileIfExists, mkdirp } from "./fs-helpers.js";
 
 const MYCELIUM_DIR = "~/.mycelium";

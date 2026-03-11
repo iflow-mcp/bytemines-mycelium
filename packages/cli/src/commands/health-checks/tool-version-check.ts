@@ -2,7 +2,7 @@
  * Tool installation and version detection checks for doctor command.
  */
 
-import { TOOL_REGISTRY, resolvePath, pathExists } from "@mycelish/core";
+import { TOOL_REGISTRY, resolvePath, pathExists } from "@iflow-mcp/bytemines-mycelium-core";
 import type { DiagnosticResult } from "./types.js";
 
 /**

@@ -1,7 +1,7 @@
 import { randomBytes } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
-import { createLogEntry, type LogEntry, type LogEntryInput, type LogLevel } from "@mycelish/core";
+import { createLogEntry, type LogEntry, type LogEntryInput, type LogLevel } from "@iflow-mcp/bytemines-mycelium-core";
 import { TraceStore, type TraceQueryOptions } from "./trace-store.js";
 
 export interface TracerOptions {

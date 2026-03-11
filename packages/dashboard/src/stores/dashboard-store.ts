@@ -1,6 +1,6 @@
 import { create } from "zustand";
 import { fetchDashboardState, sendToggle, fetchPlugins, togglePlugin as apiTogglePlugin, togglePluginItem as apiTogglePluginItem, removeSkill, removeMcp, removePlugin } from "@/lib/api";
-import type { PluginInfo } from "@mycelish/core";
+import type { PluginInfo } from "@iflow-mcp/bytemines-mycelium-core";
 import type { Status } from "@/types";
 
 let DEBUG_STORE = false;

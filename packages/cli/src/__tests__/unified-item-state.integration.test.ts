@@ -9,7 +9,7 @@ import type {
   ToolId,
   McpServerConfig,
   MergedConfig,
-} from "@mycelish/core";
+} from "@iflow-mcp/bytemines-mycelium-core";
 
 // ---------------------------------------------------------------------------
 // Mocks

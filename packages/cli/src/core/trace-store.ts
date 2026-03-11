@@ -1,5 +1,5 @@
 import Database from "better-sqlite3";
-import type { LogEntry } from "@mycelish/core";
+import type { LogEntry } from "@iflow-mcp/bytemines-mycelium-core";
 
 export interface TraceQueryOptions {
   traceId?: string;

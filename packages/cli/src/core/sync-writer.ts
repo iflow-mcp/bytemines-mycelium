@@ -5,9 +5,9 @@
 import * as fs from "node:fs/promises";
 import * as path from "node:path";
 
-import type { McpServerConfig, ScannedHook } from "@mycelish/core";
+import type { McpServerConfig, ScannedHook } from "@iflow-mcp/bytemines-mycelium-core";
 import type { TraceLogger } from "./tracer.js";
-import { TOOL_REGISTRY, resolvePath, expandPath } from "@mycelish/core";
+import { TOOL_REGISTRY, resolvePath, expandPath } from "@iflow-mcp/bytemines-mycelium-core";
 import { readFileIfExists, mkdirp } from "./fs-helpers.js";
 import { getAdapter } from "./tool-adapter.js";
 

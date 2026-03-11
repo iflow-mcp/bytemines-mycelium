@@ -10,7 +10,7 @@ import { Command } from "commander";
 import * as fs from "node:fs/promises";
 import * as path from "node:path";
 import { stringify as yamlStringify } from "yaml";
-import { ensureDir, pathExists, getGlobalMyceliumPath } from "@mycelish/core";
+import { ensureDir, pathExists, getGlobalMyceliumPath } from "@iflow-mcp/bytemines-mycelium-core";
 import { parseTeamConfig, generateTeamManifest } from "../core/agent-teams.js";
 
 /**

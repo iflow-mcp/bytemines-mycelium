@@ -4,8 +4,8 @@
  */
 
 import YAML from "yaml";
-import type { ToolId, McpServerConfig } from "@mycelish/core";
-import { resolveEnvVarsInObject } from "@mycelish/core";
+import type { ToolId, McpServerConfig } from "@iflow-mcp/bytemines-mycelium-core";
+import { resolveEnvVarsInObject } from "@iflow-mcp/bytemines-mycelium-core";
 
 // ============================================================================
 // Types

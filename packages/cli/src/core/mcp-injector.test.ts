@@ -4,7 +4,7 @@
  */
 
 import { describe, it, expect } from "vitest";
-import type { McpServerConfig } from "@mycelish/core";
+import type { McpServerConfig } from "@iflow-mcp/bytemines-mycelium-core";
 
 // Import the module under test (doesn't exist yet - tests will fail)
 import {

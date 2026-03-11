@@ -21,8 +21,8 @@ vi.mock("node:fs/promises", () => ({
   default: { writeFile: mockWriteFile, appendFile: vi.fn() },
 }));
 
-vi.mock("@mycelish/core", async () => {
-  const actual = await vi.importActual<typeof import("@mycelish/core")>("@mycelish/core");
+vi.mock("@iflow-mcp/bytemines-mycelium-core", async () => {
+  const actual = await vi.importActual<typeof import("@iflow-mcp/bytemines-mycelium-core")>("@iflow-mcp/bytemines-mycelium-core");
   return {
     ...actual,
     expandPath: (p: string) => p.startsWith("~") ? `/mock/home${p.slice(1)}` : p,
@@ -36,7 +36,7 @@ vi.mock("./fs-helpers.js", () => ({
 
 import { GenericAdapter } from "./auto-adapter.js";
 import { getAdapter, createAdapter, OpenClawAdapter } from "./tool-adapter.js";
-import { TOOL_REGISTRY, ALL_TOOL_IDS } from "@mycelish/core";
+import { TOOL_REGISTRY, ALL_TOOL_IDS } from "@iflow-mcp/bytemines-mycelium-core";
 
 const sampleMcp = {
   command: "npx",

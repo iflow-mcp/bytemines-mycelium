@@ -8,7 +8,7 @@ import type {
   ScannedMcp,
   ScannedHook,
   MigrationManifest,
-} from "@mycelish/core";
+} from "@iflow-mcp/bytemines-mycelium-core";
 
 import { readFileIfExists, mkdirp, MYCELIUM_HOME } from "../fs-helpers.js";
 import { isLikelySecret } from "../secret-detector.js";

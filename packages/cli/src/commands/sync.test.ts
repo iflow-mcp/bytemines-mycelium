@@ -13,7 +13,7 @@ import type {
   MergedConfig,
   SyncResult,
   ToolSyncStatus,
-} from "@mycelish/core";
+} from "@iflow-mcp/bytemines-mycelium-core";
 
 // Mock the dependencies
 vi.mock("../core/config-merger.js", () => ({

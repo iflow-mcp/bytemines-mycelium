@@ -12,10 +12,10 @@
 import * as fs from "node:fs/promises";
 import * as path from "node:path";
 import { parse as yamlParse, stringify as yamlStringify } from "yaml";
-import { expandPath, TOOL_REGISTRY } from "@mycelish/core";
+import { expandPath, TOOL_REGISTRY } from "@iflow-mcp/bytemines-mycelium-core";
 import { readFileIfExists, mkdirp } from "./fs-helpers.js";
 
-import type { ToolId, ItemState } from "@mycelish/core";
+import type { ToolId, ItemState } from "@iflow-mcp/bytemines-mycelium-core";
 
 // ============================================================================
 // Types

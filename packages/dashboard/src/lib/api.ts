@@ -1,4 +1,4 @@
-import type { ToggleAction, DashboardState, ToolScanResult, MigrationPlan, MigrationResult, MarketplaceEntry, MarketplaceConfig, PluginInfo, MarketplaceSource } from "@mycelish/core";
+import type { ToggleAction, DashboardState, ToolScanResult, MigrationPlan, MigrationResult, MarketplaceEntry, MarketplaceConfig, PluginInfo, MarketplaceSource } from "@iflow-mcp/bytemines-mycelium-core";
 
 async function fetchJSON<T>(url: string, init?: RequestInit): Promise<T> {
   const res = await fetch(url, init);

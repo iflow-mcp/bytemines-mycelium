@@ -10,7 +10,7 @@ import { Command } from "commander";
 import * as fs from "node:fs/promises";
 import * as path from "node:path";
 import * as os from "node:os";
-import { expandPath, TOOL_REGISTRY, resolvePath } from "@mycelish/core";
+import { expandPath, TOOL_REGISTRY, resolvePath } from "@iflow-mcp/bytemines-mycelium-core";
 import { getTracer } from "../core/global-tracer.js";
 import { MYCELIUM_HOME } from "../core/fs-helpers.js";
 import {

@@ -18,7 +18,7 @@ import {
   fetchMcpFromRegistry,
 } from "../core/add-helpers.js";
 import { getTracer } from "../core/global-tracer.js";
-import { ALL_TOOL_IDS } from "@mycelish/core";
+import { ALL_TOOL_IDS } from "@iflow-mcp/bytemines-mycelium-core";
 import { syncAll } from "./sync.js";
 
 // Re-export types and functions for backward compatibility
